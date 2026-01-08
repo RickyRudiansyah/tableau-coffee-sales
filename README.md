@@ -45,6 +45,26 @@ Kolom **`size` (Small, Medium, Large)** ditambahkan pada tahap data cleaning.
 Penambahan fitur ini merupakan bagian dari **analytical decision**, bukan kesalahan data.
 
 ---
+## 📸 Preview Dashboard & Analisis (Screenshots)
+
+### 01) Dashboard Overview
+![Dashboard Overview](screenshots/01_dashboard_overview.png)
+
+### 02) Product Performance
+![Product Performance](screenshots/02_product_performance.png)
+
+### 03) Time Analysis
+![Time Analysis](screenshots/03_time_analysis.png)
+
+### 03b) Time of Day (Pie)
+![Time of Day Pie](screenshots/03b_timeofday_pie.png)
+
+### 04) Data Cleaning Summary
+![Data Cleaning Summary](screenshots/04_data_cleaning_summary.png)
+
+### 05) Size Distribution
+![Size Distribution](screenshots/05_size_distribution.png)
+
 
 ## 📈 Insight Dashboard
 Dashboard Tableau menampilkan beberapa insight utama:
@@ -56,23 +76,6 @@ Dashboard Tableau menampilkan beberapa insight utama:
 - **Ringkasan Dampak Data Cleaning**
 
 ---
-
-## 📂 Struktur Folder
-tableau-coffee-sales/
-├── data/
-│ ├── raw/ # Dataset asli
-│ └── clean/ # Dataset setelah cleaning
-├── cleaning/
-│ ├── Coffee Sales Data Cleaning.ipynb
-│ ├── Coffee_Sales_CLEAN.csv
-│ └── Coffee_Sales_CLEAN_WITH_SIZE.csv
-├── screenshots/ # Screenshot dashboard & analisis
-├── tableau/ # File Tableau (.twbx)
-└── README.md
-
-
----
-
 ## 🛠 Tools & Teknologi
 - **Python (Pandas)** – Data Cleaning & Feature Engineering
 - **Tableau** – Data Visualization & Dashboard
