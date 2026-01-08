@@ -11,7 +11,7 @@ Analisis difokuskan pada:
 - Pola penjualan berdasarkan waktu
 - Dampak data cleaning terhadap kualitas analisis
 
-Project ini dibuat sebagai **portfolio Data Analyst** dan bagian dari seleksi **IT Division**.
+Project ini dibuat sebagai **portfolio Data Analyst** 
 
 ---
 
